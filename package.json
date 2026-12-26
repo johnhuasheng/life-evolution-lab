@@ -1,0 +1,22 @@
+{
+  "name": "evolution-lab",
+  "version": "4.0.0",
+  "private": true,
+  "description": "生命进化实验室：像素风生态进化模拟器",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "open": "node tools/open.mjs",
+    "watch": "node tools/build.mjs --watch",
+    "serve": "node tools/serve.mjs",
+    "phone": "node tools/serve.mjs --lan",
+    "test": "node tools/build.mjs && node tests/core.mjs",
+    "test:browser": "node tools/build.mjs && node tests/browser.mjs",
+    "balance": "node tests/balance.mjs",
+    "selection": "node tests/selection.mjs",
+    "speed": "node tests/speed.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}
