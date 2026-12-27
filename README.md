@@ -1,3 +1,21 @@
+# 生命进化实验室 4.0
+
+从像素生态系统观察动植物繁衍、遗传与自然选择，追踪气候、疫病和山火对种群长期变化的影响。
+
+[打开在线演示](https://johnhuasheng.github.io/project-gallery/play/life-evolution-lab/) · [手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/life-evolution-lab/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [系统结构](https://github.com/johnhuasheng/life-evolution-lab/blob/main/docs/%E6%9E%B6%E6%9E%84%E8%AF%B4%E6%98%8E.md)
+- [模拟核心](https://github.com/johnhuasheng/life-evolution-lab/blob/main/src/sim.js)
+- [后续版本](https://github.com/johnhuasheng/forest-ranger)
+
+[MIT 许可](./LICENSE) · MIT 仅适用于 johnhuasheng 有权许可的原创程序代码。第三方代码、教程与示例、课程文档、数据、模型、硬件设计、字体和影音图片均保留各自权利及原许可。
+
+---
+
+## 原项目文档
+
 # 生命进化实验室
 
 **想玩**：双击 `打开游戏.bat`，或者直接双击 `dist\evolution.html`。
